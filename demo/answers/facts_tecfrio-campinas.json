@@ -1,0 +1,41 @@
+[
+ {
+  "attribute": "name",
+  "value": "TecFrio Campinas",
+  "source_url": "https://tecfrio-campinas.example/",
+  "quote": "TecFrio Campinas"
+ },
+ {
+  "attribute": "services",
+  "value": [
+   "Conserto de geladeira",
+   "máquina de lavar"
+  ],
+  "source_url": "https://tecfrio-campinas.example/",
+  "quote": "Conserto de geladeira e máquina de lavar."
+ },
+ {
+  "attribute": "visit_fee_brl",
+  "value": 60,
+  "source_url": "https://tecfrio-campinas.example/",
+  "quote": "Visita técnica grátis para clientes do plano anual."
+ },
+ {
+  "attribute": "phone",
+  "value": "(19) 99700-1122",
+  "source_url": "https://tecfrio-campinas.example/",
+  "quote": "Contato: (19) 99700-1122"
+ },
+ {
+  "attribute": "years_in_business",
+  "value": 20,
+  "source_url": "https://tecfrio-campinas.example/sobre",
+  "quote": "com 20 anos de experiência"
+ },
+ {
+  "attribute": "emergency_24h",
+  "value": true,
+  "source_url": "https://tecfrio-campinas.example/sobre",
+  "quote": "Atendimento de emergência 24 horas."
+ }
+]

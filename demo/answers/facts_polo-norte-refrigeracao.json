@@ -1,0 +1,74 @@
+[
+ {
+  "attribute": "name",
+  "value": "Polo Norte Refrigeração",
+  "source_url": "https://polonorte-refrigeracao.example/",
+  "quote": "Polo Norte Refrigeração"
+ },
+ {
+  "attribute": "years_in_business",
+  "value": 12,
+  "source_url": "https://polonorte-refrigeracao.example/",
+  "quote": "Há 12 anos consertando geladeiras"
+ },
+ {
+  "attribute": "neighbourhoods",
+  "value": [
+   "Cambuí",
+   "Taquaral",
+   "Barão Geraldo",
+   "Sousas"
+  ],
+  "source_url": "https://polonorte-refrigeracao.example/",
+  "quote": "Atendemos Cambuí, Taquaral, Barão Geraldo e Sousas."
+ },
+ {
+  "attribute": "services",
+  "value": [
+   "Conserto de geladeira",
+   "Troca de compressor",
+   "Recarga de gás"
+  ],
+  "source_url": "https://polonorte-refrigeracao.example/servicos",
+  "quote": "Conserto de geladeira Troca de compressor Recarga de gás"
+ },
+ {
+  "attribute": "visit_fee_brl",
+  "value": 90,
+  "source_url": "https://polonorte-refrigeracao.example/servicos",
+  "quote": "Visita técnica: R$ 90,00, descontada do valor do conserto."
+ },
+ {
+  "attribute": "brands_serviced",
+  "value": [
+   "Brastemp",
+   "Consul",
+   "Electrolux",
+   "Samsung"
+  ],
+  "source_url": "https://polonorte-refrigeracao.example/servicos",
+  "quote": "Marcas atendidas: Brastemp, Consul, Electrolux e Samsung."
+ },
+ {
+  "attribute": "warranty_days",
+  "value": 90,
+  "source_url": "https://polonorte-refrigeracao.example/servicos",
+  "quote": "Garantia de 90 dias em todos os serviços."
+ },
+ {
+  "attribute": "phone",
+  "value": "(19) 99876-5432",
+  "source_url": "https://polonorte-refrigeracao.example/contato",
+  "quote": "WhatsApp: (19) 99876-5432"
+ },
+ {
+  "attribute": "payment_methods",
+  "value": [
+   "Pix",
+   "cartão de crédito",
+   "débito"
+  ],
+  "source_url": "https://polonorte-refrigeracao.example/contato",
+  "quote": "Pagamento em Pix, cartão de crédito e débito."
+ }
+]

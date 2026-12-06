@@ -1,0 +1,67 @@
+[
+ {
+  "attribute": "name",
+  "value": "Geladeira Fácil Assistência Técnica",
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Geladeira Fácil Assistência Técnica"
+ },
+ {
+  "attribute": "cnpj",
+  "value": "12.345.678/0001-95",
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "CNPJ 12.345.678/0001-95"
+ },
+ {
+  "attribute": "services",
+  "value": [
+   "Conserto de geladeira",
+   "freezer",
+   "frigobar"
+  ],
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Conserto de geladeira, freezer e frigobar"
+ },
+ {
+  "attribute": "same_day_service",
+  "value": true,
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "com atendimento no mesmo dia"
+ },
+ {
+  "attribute": "visit_fee_brl",
+  "value": 70,
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Taxa de diagnóstico: R$ 70,00."
+ },
+ {
+  "attribute": "neighbourhoods",
+  "value": [
+   "Campinas",
+   "Hortolândia",
+   "Sumaré"
+  ],
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Atendemos toda Campinas, Hortolândia e Sumaré."
+ },
+ {
+  "attribute": "phone",
+  "value": "(19) 3232-4545",
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Telefone (19) 3232-4545."
+ },
+ {
+  "attribute": "payment_methods",
+  "value": [
+   "Pix",
+   "cartão"
+  ],
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Aceitamos Pix e cartão."
+ },
+ {
+  "attribute": "warranty_days",
+  "value": 180,
+  "source_url": "https://geladeirafacil.example/",
+  "quote": "Serviço com 6 meses de garantia."
+ }
+]

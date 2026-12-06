@@ -1,0 +1,24 @@
+# Same agent, another market: only the market block and the sector layer change.
+market:
+  service: marido de aluguel e pequenos reparos residenciais
+  city: São Paulo
+  state: SP
+  max_candidates: 20
+
+aggregators: [getninjas.com.br, habitissimo.com.br, olx.com.br, google.com, facebook.com, instagram.com]
+
+catalogue:
+  generic:
+    name:                 {type: text, question: Nome comercial da empresa ou do profissional}
+    phone:                {type: phone, question: Telefone ou WhatsApp de contato}
+    cnpj:                 {type: cnpj, question: CNPJ, se aparecer no site}
+    neighbourhoods:       {type: list, question: Bairros ou regiões atendidas}
+    services:             {type: list, question: Serviços oferecidos}
+    visit_fee_brl:        {type: money, question: Valor da visita ou orçamento}
+    payment_methods:      {type: list, question: Formas de pagamento aceitas}
+    years_in_business:    {type: integer, question: Há quantos anos atua}
+  sector:
+    hourly_rate_brl:      {type: money, question: Valor da hora de serviço}
+    minimum_charge_brl:   {type: money, question: Valor mínimo cobrado por chamado}
+    brings_materials:     {type: boolean, question: Fornece o material ou só a mão de obra}
+    emergency_24h:        {type: boolean, question: Atende 24 horas ou emergência}

@@ -1,0 +1,26 @@
+# One file per market. Only this file and the sector layer change between clients.
+market:
+  service: conserto de geladeira e refrigerador
+  city: Campinas
+  state: SP
+  max_candidates: 15
+
+# Sites that list many providers instead of being one. They help discovery but
+# are not competitors themselves.
+aggregators: [getninjas.com.br, habitissimo.com.br, olx.com.br, google.com, facebook.com, instagram.com, classificados.example]
+
+catalogue:
+  generic:
+    name:                 {type: text, question: Nome comercial da empresa}
+    phone:                {type: phone, question: Telefone ou WhatsApp de contato}
+    cnpj:                 {type: cnpj, question: CNPJ, se aparecer no site}
+    neighbourhoods:       {type: list, question: Bairros ou cidades atendidas}
+    services:             {type: list, question: Serviços oferecidos}
+    visit_fee_brl:        {type: money, question: Valor da visita técnica ou taxa de diagnóstico}
+    payment_methods:      {type: list, question: Formas de pagamento aceitas}
+    years_in_business:    {type: integer, question: Há quantos anos atua}
+  sector:
+    brands_serviced:      {type: list, question: Marcas atendidas}
+    warranty_days:        {type: integer, question: Garantia do serviço, em dias}
+    emergency_24h:        {type: boolean, question: Atende 24 horas ou emergência}
+    same_day_service:     {type: boolean, question: Atende no mesmo dia}

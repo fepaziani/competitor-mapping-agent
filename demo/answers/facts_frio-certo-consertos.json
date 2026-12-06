@@ -1,0 +1,48 @@
+[
+ {
+  "attribute": "name",
+  "value": "Frio Certo Consertos",
+  "source_url": "https://friocerto.example/",
+  "quote": "Frio Certo Consertos"
+ },
+ {
+  "attribute": "neighbourhoods",
+  "value": [
+   "Centro",
+   "Guanabara",
+   "Castelo",
+   "Jardim Proença"
+  ],
+  "source_url": "https://friocerto.example/",
+  "quote": "Bairros: Centro, Guanabara, Castelo e Jardim Proença."
+ },
+ {
+  "attribute": "phone",
+  "value": "(19) 98111-2233",
+  "source_url": "https://friocerto.example/",
+  "quote": "Ligue (19) 98111-2233."
+ },
+ {
+  "attribute": "visit_fee_brl",
+  "value": 80,
+  "source_url": "https://friocerto.example/precos",
+  "quote": "Visita: R$ 80,00"
+ },
+ {
+  "attribute": "brands_serviced",
+  "value": [
+   "Brastemp",
+   "Consul",
+   "LG",
+   "Panasonic"
+  ],
+  "source_url": "https://friocerto.example/precos",
+  "quote": "Atendemos Brastemp, Consul, LG e Panasonic."
+ },
+ {
+  "attribute": "emergency_24h",
+  "value": true,
+  "source_url": "https://friocerto.example/",
+  "quote": "Atendimento 24 horas, inclusive feriados"
+ }
+]
