@@ -5,18 +5,16 @@ An LLM agent that builds a competitor map for markets nobody has catalogued: han
 I built the original at Peers Consulting + Technology for a home-services client. It cut the market research from about a quarter to about a week and is built to be reused across clients: only the market and the sector layer of the catalogue change. That code and its results belong to the client, so this repository is a rebuild from scratch, with an offline demo on fictional businesses.
 
 ```mermaid
-flowchart TB
-    subgraph find [Find and read]
-        direction LR
-        C[1 config<br>market + catalogue] --> D[2 discovery<br>Claude + web search] --> V[3 list validation<br>aggregators, duplicates] --> W[4 web collection<br>home + key pages] --> E[5 extraction<br>fact + URL + quote]
-    end
-    subgraph keep [Keep only what checks out]
-        direction LR
-        R[6 public registry<br>BrasilAPI] --> K[7 checks<br>quote on the page?<br>value matches it?] --> N[8 normalisation] --> O[9 Excel<br>map, facts, review]
-    end
-    E --> R
-    K -. held facts .-> H[human review] -. apply-review .-> O
+flowchart LR
+    A[Config<br>market + catalogue] --> B[Discover<br>Claude + web search,<br>drop duplicates and<br>aggregators]
+    B --> C[Read the sites<br>every fact with<br>URL + quote]
+    C --> D[Check<br>quote on the page?<br>value matches it?<br>+ BrasilAPI registry]
+    D --> E[Excel map]
+    D -. held facts .-> F[Human review]
+    F -. apply-review .-> E
 ```
+
+The nine steps, one per line, are in the run log of the demo below.
 
 ## The rule: no quote, no fact
 
