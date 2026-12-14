@@ -2,7 +2,7 @@
 
 An LLM agent that builds a competitor map for markets nobody has catalogued: handyman work, appliance repair, upholstery cleaning, the small local businesses that live on WhatsApp and a one-page site. It finds the providers, reads their sites, fills a catalogue of attributes and refuses to keep any fact it cannot point to on a page.
 
-I built the original at Peers Consulting + Technology for a home-services client. It cut the market research from about a quarter to about a week and is built to be reused across clients: only the market and the sector layer of the catalogue change. That code and its results belong to the client, so this repository is a rebuild from scratch, with an offline demo on fictional businesses.
+I built the original at a consulting firm for a home-services client. It cut the market research from about a quarter to about a week and is built to be reused across clients: only the market and the sector layer of the catalogue change. That code and its results belong to the client, so this repository is a rebuild from scratch, with an offline demo on fictional businesses.
 
 ```mermaid
 flowchart LR
